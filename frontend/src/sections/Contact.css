@@ -1,0 +1,95 @@
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: start;
+}
+
+.contact-list {
+  list-style: none;
+  margin-top: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.contact-list li {
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+}
+
+.contact-list svg {
+  color: var(--red);
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.contact-list strong {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--gray-text);
+  margin-bottom: 4px;
+}
+
+.contact-list span:last-child {
+  font-size: 1rem;
+}
+
+.hours-card {
+  background: var(--gray-dark);
+  border: 1px solid #262626;
+  padding: 36px;
+}
+
+.hours-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+  color: var(--red);
+}
+
+.hours-header h3 {
+  color: var(--white);
+  font-size: 1.2rem;
+}
+
+.hours-list {
+  list-style: none;
+  margin-bottom: 28px;
+}
+
+.hours-list li {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #262626;
+  font-size: 0.95rem;
+}
+
+.hours-list li span:first-child {
+  color: var(--gray-text);
+}
+
+.hours-list li span:last-child {
+  font-weight: 600;
+}
+
+.hours-map iframe {
+  width: 100%;
+  height: 220px;
+  border: 0;
+  filter: grayscale(1) invert(0.9) contrast(0.9);
+  border-radius: 6px;
+}
+
+@media (max-width: 900px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+}

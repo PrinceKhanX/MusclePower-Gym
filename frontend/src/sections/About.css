@@ -1,0 +1,72 @@
+.about {
+  color: var(--black);
+}
+
+.section-eyebrow {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  color: var(--red);
+  margin-bottom: 12px;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 64px;
+  align-items: center;
+}
+
+.about-text p:not(.section-eyebrow) {
+  color: #444;
+  margin-bottom: 16px;
+  font-size: 1rem;
+}
+
+.about-values {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.value-card {
+  background: var(--white);
+  border: 1px solid #e5e5e5;
+  border-left: 4px solid var(--red);
+  padding: 24px 28px;
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.value-card:hover {
+  transform: translateX(8px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+.value-card svg {
+  color: var(--red);
+  flex-shrink: 0;
+  margin-top: 4px;
+}
+
+.value-card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 6px;
+  color: var(--black);
+}
+
+.value-card p {
+  color: #555;
+  font-size: 0.92rem;
+}
+
+@media (max-width: 900px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}

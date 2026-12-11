@@ -1,0 +1,68 @@
+.trainers-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.trainer-card {
+  background: var(--gray-dark);
+  border: 1px solid #262626;
+  overflow: hidden;
+  transition: transform 0.25s ease;
+}
+
+.trainer-card:hover {
+  transform: translateY(-6px);
+}
+
+.trainer-img {
+  height: 280px;
+  overflow: hidden;
+}
+
+.trainer-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.trainer-card:hover .trainer-img img {
+  transform: scale(1.08);
+}
+
+.trainer-info {
+  padding: 20px 22px 24px;
+}
+
+.trainer-info h3 {
+  font-size: 1.05rem;
+}
+
+.trainer-role {
+  display: inline-block;
+  font-family: var(--font-heading);
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--red);
+  margin: 6px 0 10px;
+}
+
+.trainer-info p {
+  color: var(--gray-text);
+  font-size: 0.85rem;
+}
+
+@media (max-width: 1000px) {
+  .trainers-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .trainers-grid {
+    grid-template-columns: 1fr;
+  }
+}
